@@ -9,6 +9,10 @@
 <meta property="og:title" content="Tech Layoff Club">
 <meta property="og:description" content="Grants, programs, ideas and people for laid-off tech workers. Not a job board.">
 <meta property="og:url" content="https://techlayoffclub.com/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#a9c8ee">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 <style>
@@ -132,11 +136,13 @@ a.g:hover{transform:translateX(-4px)}
 <style>
 .chats{position:relative;min-height:760px;overflow:hidden;background:#cfd3d9;color:#fff;display:flex;align-items:center}
 .chats canvas{position:absolute;inset:0;width:100%;height:100%}
-.chats::after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at center,rgba(40,48,60,.25),rgba(40,48,60,.5))}
+.chats::after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse 70% 60% at 50% 42%,rgba(12,18,30,.72),rgba(12,18,30,.42) 70%,rgba(12,18,30,.3))}
 .chats .in{position:relative;z-index:2;width:100%;padding-block:96px;display:flex;flex-direction:column;align-items:center;text-align:center}
+.chats .eyebrow{color:#fff!important;opacity:1!important;font-weight:600}
+.chats .sub{text-shadow:0 1px 12px rgba(0,0,0,.35)}
 .chats h2{max-width:14em;text-shadow:0 2px 24px rgba(0,0,0,.25)}
 .chats .sub{max-width:36em;margin-top:18px;font-size:17px;opacity:.95}
-.not{margin-top:52px;width:min(860px,100%);background:var(--card);color:var(--ink);border-radius:18px;box-shadow:0 30px 80px rgba(20,30,45,.3);text-align:left;display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+.not{--card:#fff;--ink:#1e2430;--muted:#5f6878;--line:#e3e7ee;--deep:#4373ba;margin-top:52px;width:min(860px,100%);background:var(--card);color:var(--ink);border-radius:18px;box-shadow:0 30px 80px rgba(20,30,45,.3);text-align:left;display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
 .not div{padding:28px;border-left:1px solid var(--line)}
 .not div:first-child{border-left:0}
 .not b{display:block;font-size:16px}
