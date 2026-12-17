@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Layoff pages | Tech Layoff Club</title>
+<meta name="description" content="A page for each big tech layoff: grants and programs open to you, ideas that fit what you did there, and people paying for those skills right now.">
+<link rel="canonical" href="https://techlayoffclub.com/layoffs/">
+<meta property="og:title" content="Layoff pages | Tech Layoff Club">
+<meta property="og:description" content="A page for each big tech layoff: grants and programs open to you, ideas that fit what you did there, and people paying for those skills right now.">
+<meta property="og:url" content="https://techlayoffclub.com/layoffs/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#a9c8ee">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--ink:light-dark(#1e2430,#eef1f6);--muted:light-dark(#5f6878,#a2abba);--blue:#588bd0;--deep:#4373ba;--line:light-dark(#e3e7ee,#2a3140);--bg:light-dark(#ffffff,#0e1218);--soft:light-dark(#f2f4f7,#151a22);--card:light-dark(#ffffff,#1a202a)}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}
+body{font:16px/1.6 Inter,system-ui,sans-serif;background:var(--bg);color:var(--ink);overflow-x:clip;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto;padding:0 28px}
+h1,h2{font-weight:300;letter-spacing:-.025em;line-height:1.05}
+h1{font-size:clamp(40px,6.2vw,78px)}
+h2{font-size:clamp(32px,4.4vw,52px)}
+h3{font-size:18px;font-weight:600;line-height:1.3}
+.eyebrow{font-size:13px;font-weight:500;color:var(--muted)}
+.pill{display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:600;border-radius:999px;padding:4px 11px;background:var(--soft);white-space:nowrap}
+.btn{display:inline-flex;align-items:center;gap:10px;font:600 15px Inter,sans-serif;border-radius:999px;padding:13px 22px;min-height:46px;text-decoration:none;border:0;cursor:pointer}
+.btn.dark{background:#0f1d33;color:#fff}.btn.glass{background:rgba(255,255,255,.7);color:#0f1d33;backdrop-filter:blur(10px)}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{position:relative;min-height:min(100svh,900px);overflow:hidden;color:#0f1d33;background:linear-gradient(180deg,#a9c8ee 0%,#cfe0f5 46%,#eaf1fa 100%);display:flex;flex-direction:column}
+.sky{position:absolute;inset:0;pointer-events:none}
+.sky i{position:absolute;border-radius:50%;filter:blur(60px);opacity:.75;animation:drift 26s ease-in-out infinite alternate}
+.sky i:nth-child(1){width:46vw;height:46vw;left:-10vw;top:-14vw;background:#7fa9e2}
+.sky i:nth-child(2){width:38vw;height:38vw;right:-8vw;top:10vh;background:#ffffff;animation-duration:32s;animation-delay:-8s}
+.sky i:nth-child(3){width:30vw;height:30vw;left:30vw;bottom:-12vw;background:#588bd0;opacity:.45;animation-duration:22s;animation-delay:-4s}
+@keyframes drift{0%{transform:translate(0,0) scale(1)}50%{transform:translate(6vw,4vh) scale(1.12)}100%{transform:translate(-4vw,8vh) scale(.94)}}
+.orb{position:absolute;border-radius:50%;background:radial-gradient(circle at 32% 28%,rgba(255,255,255,.95),rgba(255,255,255,.25) 38%,rgba(88,139,208,.35) 70%,rgba(67,115,186,.55));box-shadow:inset -10px -14px 30px rgba(67,115,186,.35),0 30px 60px rgba(30,60,110,.18);animation:float 12s ease-in-out infinite}
+.ring{position:absolute;border-radius:50%;border:18px solid rgba(255,255,255,.55);box-shadow:0 20px 50px rgba(30,60,110,.15),inset 0 0 20px rgba(88,139,208,.3);animation:float 15s ease-in-out infinite reverse}
+.pillar{position:absolute;border-radius:40px;background:linear-gradient(160deg,rgba(255,255,255,.7),rgba(170,200,238,.35));backdrop-filter:blur(6px);border:1px solid rgba(255,255,255,.7);box-shadow:0 30px 60px rgba(30,60,110,.15);animation:float 18s ease-in-out infinite}
+@keyframes float{0%,100%{transform:translateY(0) rotate(0)}50%{transform:translateY(-22px) rotate(6deg)}}
+.nav{position:relative;z-index:3;display:flex;justify-content:space-between;align-items:center;gap:12px;padding-top:22px;flex-wrap:wrap}
+.nav .brand,.nav .links{background:rgba(255,255,255,.72);backdrop-filter:blur(10px);border-radius:999px;padding:9px 16px;font-size:13px;font-weight:600}
+.nav .brand{text-decoration:none;display:flex;gap:8px;align-items:center}
+.nav .brand b{width:18px;height:18px;border-radius:5px;background:#1e2430;display:inline-block}
+.nav .links{display:flex;gap:18px}.nav .links a{text-decoration:none;color:#3b4658}
+.hero-body{position:relative;z-index:2;flex:1;display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,.9fr);gap:40px;align-items:center;padding-block:56px 40px}
+.hero .lead{font-size:18px;color:#2d3b52;max-width:33em;margin-top:22px}
+.hero .ctas{display:flex;gap:10px;flex-wrap:wrap;margin-top:30px}
+.glass{display:flex;flex-direction:column;gap:12px}
+.g{background:rgba(255,255,255,.62);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid rgba(255,255,255,.8);border-radius:16px;padding:16px 18px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 14px;box-shadow:0 10px 30px rgba(30,60,110,.08);text-decoration:none;transition:transform .25s}
+a.g:hover{transform:translateX(-4px)}
+.g .num{grid-row:span 2;font-size:12px;font-weight:600;color:#4373ba;background:#fff;border-radius:8px;width:30px;height:30px;display:grid;place-items:center}
+.g b{font-size:15px;color:#0f1d33}.g span{font-size:13.5px;color:#4a5568;line-height:1.45}
+.g.top{background:rgba(255,255,255,.4);grid-template-columns:minmax(0,1fr)}
+.g.top b{font-size:13px;color:#3b4658}
+.strip{position:relative;z-index:2;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding-bottom:22px;font-size:12.5px;font-weight:600;color:#3b4658}
+.strip span{background:rgba(255,255,255,.6);border-radius:999px;padding:7px 14px}
+@media(max-width:900px){.hero-body{grid-template-columns:minmax(0,1fr)}.ring,.pillar{display:none}}
+</style>
+<style>
+.hero.sub{min-height:0}
+.hero.sub .hero-body{grid-template-columns:minmax(0,1fr);padding-block:72px 64px}
+.hero.sub .hero-body{width:100%}
+.hero.sub .hero-body>div{max-width:900px}
+.hero.sub h1{font-size:clamp(38px,5.4vw,64px)}
+</style>
+<header class="hero sub">
+<div class="sky"><i></i><i></i><i></i></div>
+<div class="orb" style="width:130px;height:130px;right:12%;top:30%"></div>
+<div class="ring" style="width:160px;height:160px;right:26%;bottom:-60px;animation-delay:-3s"></div>
+<div class="wrap" style="width:100%"><nav class="nav"><a class="brand" href="/"><b></b>Tech Layoff Club</a><div class="links"><a href="/layoffs/">Layoffs</a><a href="/coffee-chats/">Coffee chats</a><a href="/#about">About</a><a href="/get-matched/">Get matched</a></div></nav></div>
+<div class="wrap hero-body">
+<div>
+<p class="eyebrow" style="color:#3b4658">Layoff pages</p>
+<h1 style="margin-top:14px">Got cut somewhere specific? Start here.</h1>
+<p class="lead">Every big layoff gets its own page, with the grants and programs open to you, ideas that fit what you did there, and people paying for those skills right now.</p>
+</div>
+</div>
+</header>
+
+<style>
+.layoffs{padding:110px 0}
+.lhead{display:flex;justify-content:space-between;align-items:end;gap:28px;flex-wrap:wrap}
+.lhead p{max-width:30em;color:var(--muted)}
+.lgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:18px;margin-top:0}
+.lc{position:relative;overflow:hidden;border-radius:20px;padding:28px;min-height:280px;display:flex;flex-direction:column;justify-content:space-between;text-decoration:none;color:#0f1d33;background:linear-gradient(150deg,#cfe0f5,#a9c8ee);transition:transform .25s,box-shadow .25s}
+.lc:hover{transform:translateY(-4px);box-shadow:0 24px 60px rgba(30,60,110,.18)}
+.lc .orb{width:120px;height:120px;right:-20px;top:-20px}
+.lc .mark{display:inline-block;background:#0f1d33;color:#fff;border-radius:999px;padding:6px 14px;font-weight:700;font-size:14px;letter-spacing:-.01em}
+.lc h3{font-size:24px;font-weight:400;letter-spacing:-.015em;line-height:1.2;margin-top:18px;position:relative}
+.lc .meta{display:flex;justify-content:space-between;align-items:center;gap:10px;font-size:13px;font-weight:600;color:#3b4658;position:relative}
+.lc .meta b{color:#4373ba}
+.lc.soon{background:var(--soft);color:var(--ink);border:1px dashed var(--line)}
+.lc.soon h3{color:var(--ink)}
+.lc.soon p{color:var(--muted);font-size:15px;margin-top:10px}
+</style>
+<section class="layoffs" id="layoffs" style="padding-top:80px"><div class="wrap">
+<div class="lgrid">
+<a class="lc" href="/layoffs/vanta-dec-15-2026/"><div class="orb"></div><div><span class="mark">Vanta</span><h3>Got laid off from Vanta? Here's what's actually open to you.</h3></div><div class="meta"><span>Dec 15, 2026 · about 315 people</span><b>Open page →</b></div></a>
+<div class="lc soon"><div><span class="pill">More coming</span><h3 style="margin-top:18px">Laid off from somewhere else?</h3><p>We're adding pages for more layoffs. In the meantime, most of the grants and programs on the Vanta page are open to anyone who got laid off.</p></div><div class="meta"><a href="/layoffs/vanta-dec-15-2026/#money" style="color:var(--deep);text-decoration:none;font-weight:600">See the grants →</a></div></div>
+</div>
+</div></section>
+
+
+<style>
+.metrics{background:var(--soft);padding:96px 0}
+.metrics h2{text-align:center;max-width:16em;margin:0 auto}
+.mgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px;margin-top:64px}
+.mgrid div{border-top:1px solid var(--line);padding-top:22px}
+.mgrid strong{display:block;font-size:clamp(52px,7vw,88px);font-weight:300;letter-spacing:-.04em;line-height:1}
+.mgrid p{color:var(--muted);margin-top:14px;max-width:22em;font-size:15px}
+@media(max-width:760px){.mgrid{grid-template-columns:minmax(0,1fr);gap:28px;margin-top:40px}}
+</style>
+<section class="metrics"><div class="wrap">
+<h2>Stuff most laid-off people never find out about</h2>
+<div class="mgrid">
+<div><strong>$50k</strong><p>A grant with no equity and no strings, open to anyone, any time of year.</p></div>
+<div><strong>6</strong><p>US states that pay you unemployment while you start your own business instead of job hunting.</p></div>
+<div><strong>$28k</strong><p>What Ontario can give a laid-off person for training and living costs. The US has its own version too.</p></div>
+</div>
+</div></section>
+
+
+<style>
+.cta{background:var(--soft);padding:88px 0}
+.cta .in{display:flex;justify-content:space-between;align-items:center;gap:28px;flex-wrap:wrap}
+.cta p{color:var(--muted);margin-top:12px;max-width:34em}
+</style>
+<section class="cta"><div class="wrap in">
+<div><h2>Want to talk to someone who gets it?</h2><p>We hand-match you for a free 1:1 coffee chat with another laid-off tech worker. No agenda, no pitch.</p></div>
+<a class="btn dark" href="/get-matched/">Get matched for a coffee chat →</a>
+</div></section>
+
+<style>
+.foot{background:#0f1622;color:#8792a3;padding:48px 0;font-size:13px}
+.foot .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.foot b{color:#fff}
+</style>
+<footer class="foot"><div class="wrap"><span><b>Tech Layoff Club</b> · started by someone who was laid off too</span><span>We're not a law firm or a financial advisor. We just collect stuff that helps.</span></div></footer>
+
+</body>
+</html>

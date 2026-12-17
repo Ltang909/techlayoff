@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Get matched for a coffee chat | Tech Layoff Club</title>
+<meta name="description" content="Request a free, hand-matched 1:1 coffee chat with another laid-off tech worker. Takes about 2 minutes.">
+<link rel="canonical" href="https://techlayoffclub.com/get-matched/">
+<meta property="og:title" content="Get matched for a coffee chat | Tech Layoff Club">
+<meta property="og:description" content="Request a free, hand-matched 1:1 coffee chat with another laid-off tech worker. Takes about 2 minutes.">
+<meta property="og:url" content="https://techlayoffclub.com/get-matched/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#a9c8ee">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--ink:light-dark(#1e2430,#eef1f6);--muted:light-dark(#5f6878,#a2abba);--blue:#588bd0;--deep:#4373ba;--line:light-dark(#e3e7ee,#2a3140);--bg:light-dark(#ffffff,#0e1218);--soft:light-dark(#f2f4f7,#151a22);--card:light-dark(#ffffff,#1a202a)}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}
+body{font:16px/1.6 Inter,system-ui,sans-serif;background:var(--bg);color:var(--ink);overflow-x:clip;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto;padding:0 28px}
+h1,h2{font-weight:300;letter-spacing:-.025em;line-height:1.05}
+h1{font-size:clamp(40px,6.2vw,78px)}
+h2{font-size:clamp(32px,4.4vw,52px)}
+h3{font-size:18px;font-weight:600;line-height:1.3}
+.eyebrow{font-size:13px;font-weight:500;color:var(--muted)}
+.pill{display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:600;border-radius:999px;padding:4px 11px;background:var(--soft);white-space:nowrap}
+.btn{display:inline-flex;align-items:center;gap:10px;font:600 15px Inter,sans-serif;border-radius:999px;padding:13px 22px;min-height:46px;text-decoration:none;border:0;cursor:pointer}
+.btn.dark{background:#0f1d33;color:#fff}.btn.glass{background:rgba(255,255,255,.7);color:#0f1d33;backdrop-filter:blur(10px)}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{position:relative;min-height:min(100svh,900px);overflow:hidden;color:#0f1d33;background:linear-gradient(180deg,#a9c8ee 0%,#cfe0f5 46%,#eaf1fa 100%);display:flex;flex-direction:column}
+.sky{position:absolute;inset:0;pointer-events:none}
+.sky i{position:absolute;border-radius:50%;filter:blur(60px);opacity:.75;animation:drift 26s ease-in-out infinite alternate}
+.sky i:nth-child(1){width:46vw;height:46vw;left:-10vw;top:-14vw;background:#7fa9e2}
+.sky i:nth-child(2){width:38vw;height:38vw;right:-8vw;top:10vh;background:#ffffff;animation-duration:32s;animation-delay:-8s}
+.sky i:nth-child(3){width:30vw;height:30vw;left:30vw;bottom:-12vw;background:#588bd0;opacity:.45;animation-duration:22s;animation-delay:-4s}
+@keyframes drift{0%{transform:translate(0,0) scale(1)}50%{transform:translate(6vw,4vh) scale(1.12)}100%{transform:translate(-4vw,8vh) scale(.94)}}
+.orb{position:absolute;border-radius:50%;background:radial-gradient(circle at 32% 28%,rgba(255,255,255,.95),rgba(255,255,255,.25) 38%,rgba(88,139,208,.35) 70%,rgba(67,115,186,.55));box-shadow:inset -10px -14px 30px rgba(67,115,186,.35),0 30px 60px rgba(30,60,110,.18);animation:float 12s ease-in-out infinite}
+.ring{position:absolute;border-radius:50%;border:18px solid rgba(255,255,255,.55);box-shadow:0 20px 50px rgba(30,60,110,.15),inset 0 0 20px rgba(88,139,208,.3);animation:float 15s ease-in-out infinite reverse}
+.pillar{position:absolute;border-radius:40px;background:linear-gradient(160deg,rgba(255,255,255,.7),rgba(170,200,238,.35));backdrop-filter:blur(6px);border:1px solid rgba(255,255,255,.7);box-shadow:0 30px 60px rgba(30,60,110,.15);animation:float 18s ease-in-out infinite}
+@keyframes float{0%,100%{transform:translateY(0) rotate(0)}50%{transform:translateY(-22px) rotate(6deg)}}
+.nav{position:relative;z-index:3;display:flex;justify-content:space-between;align-items:center;gap:12px;padding-top:22px;flex-wrap:wrap}
+.nav .brand,.nav .links{background:rgba(255,255,255,.72);backdrop-filter:blur(10px);border-radius:999px;padding:9px 16px;font-size:13px;font-weight:600}
+.nav .brand{text-decoration:none;display:flex;gap:8px;align-items:center}
+.nav .brand b{width:18px;height:18px;border-radius:5px;background:#1e2430;display:inline-block}
+.nav .links{display:flex;gap:18px}.nav .links a{text-decoration:none;color:#3b4658}
+.hero-body{position:relative;z-index:2;flex:1;display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,.9fr);gap:40px;align-items:center;padding-block:56px 40px}
+.hero .lead{font-size:18px;color:#2d3b52;max-width:33em;margin-top:22px}
+.hero .ctas{display:flex;gap:10px;flex-wrap:wrap;margin-top:30px}
+.glass{display:flex;flex-direction:column;gap:12px}
+.g{background:rgba(255,255,255,.62);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid rgba(255,255,255,.8);border-radius:16px;padding:16px 18px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 14px;box-shadow:0 10px 30px rgba(30,60,110,.08);text-decoration:none;transition:transform .25s}
+a.g:hover{transform:translateX(-4px)}
+.g .num{grid-row:span 2;font-size:12px;font-weight:600;color:#4373ba;background:#fff;border-radius:8px;width:30px;height:30px;display:grid;place-items:center}
+.g b{font-size:15px;color:#0f1d33}.g span{font-size:13.5px;color:#4a5568;line-height:1.45}
+.g.top{background:rgba(255,255,255,.4);grid-template-columns:minmax(0,1fr)}
+.g.top b{font-size:13px;color:#3b4658}
+.strip{position:relative;z-index:2;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding-bottom:22px;font-size:12.5px;font-weight:600;color:#3b4658}
+.strip span{background:rgba(255,255,255,.6);border-radius:999px;padding:7px 14px}
+@media(max-width:900px){.hero-body{grid-template-columns:minmax(0,1fr)}.ring,.pillar{display:none}}
+</style>
+<style>
+.hero.sub{min-height:0}
+.hero.sub .hero-body{grid-template-columns:minmax(0,1fr);padding-block:72px 64px}
+.hero.sub .hero-body{width:100%}
+.hero.sub .hero-body>div{max-width:900px}
+.hero.sub h1{font-size:clamp(38px,5.4vw,64px)}
+</style>
+<style>.hero.sub .hero-body{padding-block:56px 40px}</style>
+<header class="hero sub">
+<div class="sky"><i></i><i></i><i></i></div>
+<div class="orb" style="width:130px;height:130px;right:12%;top:30%"></div>
+<div class="ring" style="width:160px;height:160px;right:26%;bottom:-60px;animation-delay:-3s"></div>
+<div class="wrap" style="width:100%"><nav class="nav"><a class="brand" href="/"><b></b>Tech Layoff Club</a><div class="links"><a href="/layoffs/">Layoffs</a><a href="/coffee-chats/">Coffee chats</a><a href="/#about">About</a><a href="/get-matched/">Get matched</a></div></nav></div>
+<div class="wrap hero-body">
+<div>
+<p class="eyebrow" style="color:#3b4658">Get matched</p>
+<h1 style="margin-top:14px">Get matched with someone who gets it.</h1>
+<p class="lead">A free 1:1 coffee chat with another tech worker who was recently laid off. Matched by hand, anonymous by default.</p>
+</div>
+</div>
+</header>
+
+<style>
+.join{position:relative;overflow:hidden;background:linear-gradient(135deg,#4373ba,#588bd0 55%,#8fb3e6);color:#fff;padding:110px 0}
+.join .sky i{opacity:.35}
+.join .in{position:relative;z-index:2;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:56px;align-items:start}
+.how{list-style:none;counter-reset:n;margin-top:26px;display:flex;flex-direction:column;gap:12px;max-width:30em}
+.how li{counter-increment:n;display:grid;grid-template-columns:34px minmax(0,1fr);gap:2px 14px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.25);border-radius:14px;padding:14px 16px}
+.how li::before{content:counter(n);grid-row:span 2;width:30px;height:30px;border-radius:50%;background:#fff;color:#4373ba;font-weight:700;font-size:13px;display:grid;place-items:center}
+.how b{font-size:15px}.how span{font-size:14px;opacity:.9}
+.join p.d{margin-top:18px;font-size:17px;opacity:.95;max-width:28em}
+.fcard{background:rgba(255,255,255,.97);color:#0f1d33;border-radius:22px;padding:34px;box-shadow:0 30px 80px rgba(15,30,60,.25)}
+.field{margin-bottom:18px}
+.fcard label{display:block;font-size:13px;font-weight:600;margin-bottom:7px;color:#1e2430}
+.fcard input[type=text],.fcard input[type=email],.fcard input[type=url],.fcard select{width:100%;font:16px Inter,sans-serif;padding:12px 14px;min-height:48px;border:1px solid #dfe4ec;border-radius:12px;background:#fff;color:#0f1d33}
+.fcard input:focus,.fcard select:focus{outline:none;border-color:#588bd0;box-shadow:0 0 0 3px rgba(88,139,208,.2)}
+.checks{display:flex;flex-direction:column;gap:8px}
+.checks label{display:flex;gap:10px;align-items:center;font-size:15px;font-weight:400;margin:0;padding:12px 14px;border:1px solid #dfe4ec;border-radius:12px;cursor:pointer}
+.checks label:has(input:checked){border-color:#588bd0;background:#f0f5fc}
+.checks input{width:18px;height:18px;accent-color:#4373ba}
+#submitBtn{width:100%;justify-content:center;background:#0f1d33;color:#fff;margin-top:6px}
+#submitBtn[disabled]{opacity:.6;cursor:wait}
+.fine{margin-top:6px;font-size:13px;color:#5f6878}
+.error{margin-top:12px;font-size:14px;color:#b4442f;display:none}
+.done{display:none;background:rgba(255,255,255,.97);color:#0f1d33;border-radius:22px;padding:34px;font-size:17px;box-shadow:0 30px 80px rgba(15,30,60,.25)}
+@media(max-width:900px){.join .in{grid-template-columns:minmax(0,1fr);gap:32px}}
+</style>
+<section class="join" id="join" style="padding-top:48px">
+<div class="sky"><i></i><i></i><i></i></div>
+<div class="wrap in">
+<div>
+<p class="d">A full calendar used to come with the job. The good conversations don't have to stop with it. Here's how it works:</p>
+<ol class="how">
+<li><b>Tell us a little about you</b><span>Takes about 2 minutes. A nickname is fine.</span></li>
+<li><b>We match you by hand</b><span>With another laid-off tech worker, usually someone in a similar kind of role. We're matching in small batches, so it can take a bit.</span></li>
+<li><b>You get an email intro</b><span>Then you two pick voice, video or text, and a time that works.</span></li>
+</ol>
+<p class="d" style="margin-top:22px;font-size:15px">It's free. Nobody sees your info except the person you're matched with, and only what you choose to share.</p>
+</div>
+<div>
+<form class="fcard" id="waitlistForm" novalidate="">
+<div class="field">
+<label for="f-name">What should we call you? (only thing public facing)</label>
+<input type="text" id="f-name" autocomplete="nickname" required="">
+<p class="fine">A nickname is fine.</p>
+</div>
+<div class="field">
+<label for="f-email">Email (won't be public facing, used to send meeting invites)</label>
+<input type="email" id="f-email" autocomplete="email" required="">
+</div>
+<div class="field">
+<label for="f-function">Job function (used to curate chats)</label>
+<select id="f-function">
+<option value="">Select your function</option>
+<option value="Engineering">Engineering</option>
+<option value="Product">Product</option>
+<option value="Design">Design</option>
+<option value="Marketing">Marketing</option>
+<option value="Sales">Sales</option>
+<option value="Operations">Operations</option>
+<option value="People &amp; HR">People &amp; HR</option>
+<option value="Other">Other</option>
+<option value="Prefer not to disclose">Prefer not to disclose</option>
+</select>
+</div>
+<div class="field">
+<label for="f-story">LinkedIn profile (not visible to anyone, used only to verify past employment so the community stays real)</label>
+<input type="url" id="f-story" inputmode="url" autocomplete="url" spellcheck="false" placeholder="linkedin.com/in/yourname">
+</div>
+<div class="field">
+<label>What would you want most?</label>
+<div class="checks" id="f-wants">
+<label><input type="checkbox" value="A 1:1 coffee chat with someone in the same spot"> 1:1 online coffee chats</label>
+<label><input type="checkbox" value="Job leads and referrals"> Job leads and referrals</label>
+<label><input type="checkbox" value="Just lurking for now"> Just lurking for now</label>
+</div>
+</div>
+<button class="btn" type="submit" id="submitBtn">Request a match</button>
+<p class="fine" style="margin-top:12px">No spam, ever.</p>
+<p class="error" id="formError" role="alert"></p>
+</form>
+<div class="done" id="doneMsg">Got it, your match request is in. We match people by hand in small batches, so it can take a little while. You'll get an email from me once we've found someone for you.</div>
+</div>
+</div></section>
+
+
+<style>
+.foot{background:#0f1622;color:#8792a3;padding:48px 0;font-size:13px}
+.foot .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.foot b{color:#fff}
+</style>
+<footer class="foot"><div class="wrap"><span><b>Tech Layoff Club</b> · started by someone who was laid off too</span><span>We're not a law firm or a financial advisor. We just collect stuff that helps.</span></div></footer>
+
+
+<script>
+  // Posts to the Tech Layoff Club Google Form, which feeds the linked
+  // Sheet. Entry IDs below point at the live form (responder access is
+  // "Anyone with the link", verified 2026-10-12).
+  var CONFIG = {
+    endpoint: 'https://docs.google.com/forms/d/e/1FAIpQLSf4sngDfyIK8Za7286CtZ6Pq7MMfF76U7EQ6u7x7y7VEttTKA/formResponse',
+    entries: { name: 'entry.1923042000', email: 'entry.1616939602', story: 'entry.788258972', wants: 'entry.2028165513', referral: 'entry.1818489668', jobFunction: 'entry.661880214' }
+  };
+  var form = document.getElementById('waitlistForm');
+  var errorEl = document.getElementById('formError');
+  var button = document.getElementById('submitBtn');
+
+  function showError(msg){ errorEl.textContent = msg; errorEl.style.display = 'block'; }
+  function clearError(){ errorEl.textContent = ''; errorEl.style.display = 'none'; }
+
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    clearError();
+    var name = document.getElementById('f-name').value.trim();
+    var email = document.getElementById('f-email').value.trim();
+    var storyEl = document.getElementById('f-story');
+    var story = storyEl ? storyEl.value.trim() : '';
+    var referralEl = document.getElementById('f-referral');
+    var referral = referralEl ? referralEl.value.trim() : '';
+    var jobFunctionEl = document.getElementById('f-function');
+    var jobFunction = jobFunctionEl ? jobFunctionEl.value : '';
+    var wants = Array.prototype.slice.call(document.querySelectorAll('#f-wants input:checked')).map(function(c){ return c.value; });
+
+    if(!name){ showError('Tell us what to call you. A nickname is fine.'); return; }
+    if(!email || email.indexOf('@') === -1 || email.split('@')[1].indexOf('.') === -1){ showError('That email address does not look complete.'); return; }
+    if(wants.length === 0){ showError('Pick at least one thing you would want most.'); return; }
+
+    if(!CONFIG.entries.email){
+      showError('Matching opens in a moment. Please check back shortly.');
+      return;
+    }
+    button.disabled = true;
+    var original = button.textContent;
+    button.textContent = 'Joining...';
+    var body = new URLSearchParams();
+    body.set(CONFIG.entries.name, name);
+    body.set(CONFIG.entries.email, email);
+    if(story) body.set(CONFIG.entries.story, story);
+    wants.forEach(function(w){ body.append(CONFIG.entries.wants, w); });
+    if(referral) body.set(CONFIG.entries.referral, referral);
+    if(jobFunction && CONFIG.entries.jobFunction) body.set(CONFIG.entries.jobFunction, jobFunction);
+    fetch(CONFIG.endpoint, {method: 'POST', mode: 'no-cors', body: body}).then(function(){
+      form.style.display = 'none';
+      document.getElementById('doneMsg').style.display = 'block';
+    }).catch(function(){
+      showError('Something went wrong on our side. Please try again.');
+    }).finally(function(){
+      button.disabled = false;
+      button.textContent = original;
+    });
+  });
+</script>
+</body>
+</html>
