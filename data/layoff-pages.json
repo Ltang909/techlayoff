@@ -1,0 +1,151 @@
+[
+  {
+    "slug": "vanta-dec-15-2026",
+    "name": "Vanta",
+    "date": "Dec 15, 2026",
+    "strip": "Vanta layoff · December 15, 2026",
+    "card": "Dec 15, 2026 · about 315 people",
+    "h1": "Got laid off from Vanta? Here's what's actually open to you.",
+    "lead": "That really sucks, and you're not the only one. About 315 people got cut in the same round. But there's real money out there to help you build whatever's next, and you already know more than you think.",
+    "desc": "Got laid off from Vanta? Things you're weirdly good at building now, grants you can apply for this week, states and provinces that help pay you while you start something, and free training money.",
+    "defaultPlace": "California",
+    "things": [
+      ["File for unemployment (or EI), like, today", "Even if you got severance. Some states and provinces will help pay you while you start your own thing."],
+      ["Pick one idea and try it", "Just for a weekend. You'll learn fast if it's worth more time."],
+      ["Apply to one grant with no strings", "The Basis Fellowship gives $50k, no equity, and never closes."]
+    ],
+    "ideasSub": "If you worked at Vanta, you know a lot about security and compliance. That's honestly super valuable, and tons of small companies are totally lost on it. Here are real posts from people paying for it right now.",
+    "ideas": [
+      {"k": "Idea 01", "h": "SOC 2 help for tiny startups", "p": "Lots of 5-person companies need SOC 2 to close their first big customer and have no idea where to start.", "s": "Freelance it next week, then turn what you learn into a product", "w": "Founders racing to close a first enterprise deal", "pay": [
+        ["Upwork: SOC 2 consultant for Type I readiness and audit support", "https://www.upwork.com/freelance-jobs/apply/SOC-Cloud-Security-Consultant-Type-Readiness-Evidence-Audit-Support_~022105809497575776431/"],
+        ["Upwork: fractional SOC 2 compliance officer, ongoing", "https://www.upwork.com/freelance-jobs/apply/Fractional-SOC-Audit-Security-Compliance-Officer_~022073556055894652968/"],
+        ["Vanta's own service partner program, for consultants who do this", "https://www.vanta.com/partners/msp"]]},
+      {"k": "Idea 02", "h": "A security questionnaire helper", "p": "Every sales team hates filling these out. Something that answers them fast would save people hours every week.", "s": "Ask 5 founders how they handle these right now", "w": "Sales teams at small B2B startups", "pay": [
+        ["Upwork: company hiring someone to run their security questionnaires", "https://www.upwork.com/freelance-jobs/apply/Fractional-SOC-Audit-Security-Compliance-Officer_~022073556055894652968/"],
+        ["Upwork: people already sell \"I'll fill out your questionnaire\" as a gig", "https://www.upwork.com/services/product/development-it-a-completed-security-and-privacy-questionnaire-2116984294568013814"]]},
+      {"k": "Idea 03", "h": "AI rules, made simple", "p": "Companies using AI are confused about which rules apply to them. Explaining it in plain English is a real job.", "s": "Write one really clear guide and see who reaches out", "w": "Any company shipping AI features", "pay": [
+        ["Upwork: AI governance consultant for a fintech, could become ongoing", "https://www.upwork.com/freelance-jobs/apply/Governance-Information-Security-Intellectual-Property-Consultant-FinTech-SaaS_~022082991424963592708/"],
+        ["Upwork: compliance jobs, including a $2,500 AI governance (ISO 42001) gig", "https://www.upwork.com/freelance-jobs/compliance/"]]},
+      {"k": "Idea 04", "h": "Compliance for non-tech businesses", "p": "Clinics, schools and small agencies have the same problems with way less help. Nobody is really building for them.", "s": "Call one local clinic and ask what's annoying them", "w": "Clinics, schools, small agencies", "pay": [
+        ["Upwork: HIPAA auditor for tiny 1–10 person clinics", "https://www.upwork.com/freelance-jobs/apply/HIPAA-auditor-small-practice-focus-audit-our-golden-build-M365-tenant-native-workflow_~022072815519747405864/"],
+        ["Upwork: healthcare compliance consultant, HIPAA readiness (US only)", "https://www.upwork.com/freelance-jobs/apply/Healthcare-Compliance-Security-Consultant-HIPAA-Readiness_~022078722172887013070/"],
+        ["Upwork: all HIPAA jobs", "https://www.upwork.com/freelance-jobs/hipaa/"]]}
+    ],
+    "extraOpps": [],
+    "sources": [
+      ["Investing.com via Yahoo Finance: Vanta cuts 16% of staff", "https://finance.yahoo.com/technology/articles/vanta-cuts-16-staff-hitting-162318150.html", "the 315 number is an outside estimate"],
+      ["Upwork job posts", "https://www.upwork.com/freelance-jobs/compliance/", "found Dec 16, 2026; posts close fast, so check they're still open"]
+    ]
+  },
+  {
+    "slug": "spotify-dec-9-2026",
+    "name": "Spotify",
+    "date": "Dec 9, 2026",
+    "strip": "Spotify layoff · December 9, 2026",
+    "card": "Dec 9, 2026 · about 400 people",
+    "h1": "Got laid off from Spotify? Here's what's actually open to you.",
+    "lead": "That really sucks. About 400 people, around 5% of Spotify, got cut, and about 250 more roles are proposed for 2027. Spotify's package is one of the better ones out there, and there's more money around to help you build whatever's next.",
+    "desc": "Got laid off from Spotify? Things you're weirdly good at building now, grants you can apply for this week, countries and states that help pay you while you start something, and free training money.",
+    "defaultPlace": "Sweden",
+    "things": [
+      ["Know what you're getting", "Pay through the end of the year, then severance that averages about 7 months depending on local rules, plus unused vacation paid out, outplacement and visa help."],
+      ["File for unemployment where you live", "Even with severance. In Sweden, Arbetsförmedlingen can support you for 6 months while you start a business."],
+      ["Pick one idea and try it", "Just for a weekend. You'll learn fast if it's worth more time."]
+    ],
+    "ideasSub": "If you worked at Spotify, you know music, podcasts and how audio actually finds an audience. Creators and companies pay for that every single day. Here are real posts from people paying for it right now.",
+    "ideas": [
+      {"k": "Idea 01", "h": "Podcast production for founders and brands", "p": "Tons of founders and companies start podcasts and need someone to run them: editing, show notes, clips and publishing.", "s": "Offer a fixed monthly package for one weekly show", "w": "Founders, B2B companies, creators", "pay": [
+        ["Upwork: podcast producer for a weekly interview show", "https://www.upwork.com/freelance-jobs/apply/Podcast-Producer-for-Weekly-Interview-Show-Editing-Show-Notes-Clips-Publishing_~022105799650902481209/"],
+        ["Upwork: narrative podcast editor, from a client who's spent over $1M", "https://www.upwork.com/freelance-jobs/apply/Narrative-Podcast-Editor-Needed_~022077816524629845781/"],
+        ["Upwork: podcast clip selection and trailer storyboarding", "https://www.upwork.com/freelance-jobs/apply/Podcast-Content-Producer-Needed-for-Clip-Selection-Trailer-Storyboarding_~022073558644647948495/"]]},
+      {"k": "Idea 02", "h": "Real release plans for independent artists", "p": "Indie artists want help growing on streaming, and most of what's out there is junk. Someone who knows how it actually works is rare.", "s": "Plan one artist's next release properly, from pitch to promo", "w": "Independent artists and small labels", "pay": [
+        ["Upwork: Spotify jobs, like music marketing and artist development", "https://www.upwork.com/freelance-jobs/spotify/"],
+        ["Upwork: music playlist and sync licensing jobs", "https://www.upwork.com/freelance-jobs/music-playlist/"]]},
+      {"k": "Idea 03", "h": "Help music and audio startups", "p": "Music startups need people who understand streaming, rights and listeners from the inside. That's exactly what you know.", "s": "Reach out to 3 music startups with one specific idea each", "w": "Music tech and audio startups", "pay": [
+        ["Upwork: music jobs, including content producers for music startups", "https://www.upwork.com/freelance-jobs/music/"]]}
+    ],
+    "extraOpps": [],
+    "sources": [
+      ["Stock Analysis: Spotify cuts 400 jobs, plans another 250 in 2027", "https://stockanalysis.com/news/spotify-cuts-5-percent-of-jobs/", ""],
+      ["Gizbot: Spotify severance and support details", "https://www.gizbot.com/news/spotify-layoffs-400-employees-5-percent-workforce-130261.html", ""],
+      ["DJ Mag: Spotify lays off 400 employees in restructure", "https://djmag.com/news/spotify-lays-400-employees-company-restructure", ""],
+      ["Upwork job posts", "https://www.upwork.com/freelance-jobs/spotify/", "found Dec 16, 2026; posts close fast, so check they're still open"]
+    ]
+  },
+  {
+    "slug": "miro-dec-7-2026",
+    "name": "Miro",
+    "date": "Dec 7, 2026",
+    "strip": "Miro layoff · December 7, 2026",
+    "card": "Dec 7, 2026 · number not shared",
+    "h1": "Got laid off from Miro? Here's what's actually open to you.",
+    "lead": "That really sucks, especially right after the Bending Spoons deal. Miro hasn't said how many people are leaving, just that it's many members of the team. Here's the money and help out there for whatever you do next.",
+    "desc": "Got laid off from Miro? Things you're weirdly good at building now, grants you can apply for this week, countries and states that help pay you while you start something, and free training money.",
+    "defaultPlace": "Netherlands",
+    "things": [
+      ["Get your package in writing", "Miro says everyone leaving gets a substantial separation package. Know exactly what yours includes before you sign anything."],
+      ["File for unemployment where you live", "Even with severance. In the Netherlands, UWV can let you build a business for 6 months while keeping most of your WW."],
+      ["Pick one idea and try it", "Just for a weekend. You'll learn fast if it's worth more time."]
+    ],
+    "ideasSub": "If you worked at Miro, you know how teams actually plan, run workshops and work together when they're not in the same room. Companies pay experts for exactly that. Here are real posts from people paying for it right now.",
+    "ideas": [
+      {"k": "Idea 01", "h": "Run workshops for other companies", "p": "Teams pay facilitators to run strategy sessions, retros and design sprints, and Miro is usually the tool they use.", "s": "Offer one fixed-price workshop, like a 2-hour strategy session", "w": "Startups, agencies, internal teams", "pay": [
+        ["Upwork: virtual workshop facilitator, ongoing", "https://www.upwork.com/freelance-jobs/apply/Virtual-Workshop-Facilitator_~022087979495267394840/"],
+        ["Upwork: facilitation jobs", "https://www.upwork.com/freelance-jobs/facilitation/"],
+        ["Upwork: workshop jobs, some fixed-price projects over $10k", "https://www.upwork.com/freelance-jobs/workshop/"]]},
+      {"k": "Idea 02", "h": "Set up collaboration tools for teams that never did", "p": "Lots of companies pay for tools like Miro and never set them up properly. Good templates, onboarding and training fix that.", "s": "Make 3 really good templates and share them publicly", "w": "Mid-size companies rolling out new tools", "pay": [
+        ["Contra: companies hiring freelance Miro experts", "https://contra.com/hire/miro-experts"],
+        ["Fiverr: people already sell \"I'll design your Miro workshop\" as a gig", "https://fiverr.com/sebastiantri613/design-your-miro-workshop"]]},
+      {"k": "Idea 03", "h": "Help remote teams run better", "p": "Hybrid teams are still figuring out planning, meetings and handoffs. Someone who's seen it done well can charge real money.", "s": "Write one guide on how good teams plan remotely (nothing confidential)", "w": "Distributed teams and their founders", "pay": [
+        ["Upwork: team facilitation pros, with some charging up to $400/hr", "https://www.upwork.com/hire/team-facilitation-freelancers/"],
+        ["Upwork: US workshop facilitators charging $55–$75/hr", "https://www.upwork.com/hire/workshop-facilitation-freelancers/us/"]]}
+    ],
+    "extraOpps": [],
+    "sources": [
+      ["Miro: An important update on Miro's team", "https://miro.com/blog/important-update-miro-team/", "Dec 7, 2026; no headcount given"],
+      ["Reworked: Bending Spoons acquires Miro for $1.36B", "https://www.reworked.co/collaboration-productivity/bending-spoons-acquires-miro-for-136b/", ""],
+      ["Upwork and Contra job posts", "https://www.upwork.com/freelance-jobs/facilitation/", "found Dec 16, 2026; posts close fast, so check they're still open"]
+    ]
+  },
+  {
+    "slug": "canva-nov-4-2026",
+    "name": "Canva",
+    "date": "Nov 4, 2026",
+    "strip": "Canva layoff · November 4, 2026",
+    "card": "Nov 4, 2026 · 1,271 people affected",
+    "h1": "Got laid off from Canva? Here's what's actually open to you.",
+    "lead": "Rough. You're far from alone: Canva says 1,271 people, about 22% of the company, are being laid off, moved to new roles or relocated. If you're one of the people leaving, Canva's package is better than most, and there's more money out there on top of it.",
+    "desc": "Got laid off from Canva? Things you're weirdly good at building now, grants you can apply for this week, countries and states that help pay you while you start something, and free training money.",
+    "defaultPlace": "Australia",
+    "things": [
+      ["Use your whole package", "At least 6 months of pay, you keep your equity even if you were there under a year, 12 months of health cover where Canva offers it, and you keep your MacBook."],
+      ["File for unemployment where you live", "Even with severance. In Australia, there's a program that can pay you while you start a business."],
+      ["Pick one idea and try it", "Just for a weekend. You'll learn fast if it's worth more time."]
+    ],
+    "ideasSub": "If you worked at Canva, you know design, templates and how regular people actually make stuff. Tons of small businesses will pay for that. Here are real posts from people paying for it right now.",
+    "ideas": [
+      {"k": "Idea 01", "h": "Template systems for small businesses", "p": "Lots of small teams want a set of on-brand templates they can edit themselves without breaking anything.", "s": "Build one template kit for a niche you know, like gyms or wedding vendors", "w": "Small businesses, coaches, agencies", "pay": [
+        ["Upwork: reusable on-brand social media template system in Canva", "https://www.upwork.com/freelance-jobs/apply/Social-Media-design_~022072445537355357359/"],
+        ["Upwork: 55-template luxury brand kit for wedding and event vendors", "https://www.upwork.com/jobs/~022066295160777842830"],
+        ["Upwork: all Canva jobs (about 1,900 posted)", "https://www.upwork.com/en-gb/freelance-jobs/canva/"]]},
+      {"k": "Idea 02", "h": "Sell templates on Canva itself", "p": "Canva Creators pays royalties every time someone uses your template. You know the product better than almost anyone.", "s": "Apply as a Template Creator with your portfolio (answers can take a couple of months)", "w": "Canva's 85M+ users", "pay": [
+        ["Canva Creators program: get paid royalties when people use your work", "https://www.canva.com/help/canva-creators-program/"]]},
+      {"k": "Idea 03", "h": "Decks and carousels for busy teams", "p": "Founders and B2B teams need decks and LinkedIn carousels built inside their own brand, fast.", "s": "Offer a fixed-price \"deck in 48 hours\" package", "w": "Startups, consultants, B2B marketers", "pay": [
+        ["Upwork: graphic designer for client slide decks, immediate start", "https://www.upwork.com/jobs/~022067214469808790433"],
+        ["Upwork: ongoing B2B LinkedIn graphics and carousels, Canva required", "https://www.upwork.com/freelance-jobs/apply/B2B-Graphic-Designer-for-Social-Media-LinkedIn-Graphics-Carousels-Canva-Required_~022080772907117319580/"]]},
+      {"k": "Idea 04", "h": "Ebooks and digital products", "p": "People selling guides, courses and digital downloads need them to look professional, and most can't design.", "s": "Make one sample lead magnet and post it", "w": "Coaches, creators, online sellers", "pay": [
+        ["Upwork: Canva ebook designer for two digital products", "https://www.upwork.com/freelance-jobs/apply/Canva-Ebook-Designer-for-Two-Digital-Products-Basic-Healthcare-Guide_~022066936880770849697/"],
+        ["Upwork: design and content producer for a Canadian company", "https://www.upwork.com/freelance-jobs/apply/Content-creator_~022096787430894416619/"]]}
+    ],
+    "extraOpps": [
+      {"n": "Canva Collective Fund", "amt": "$10,000", "tags": ["No equity", "Canva leavers only"], "due": "2026-12-14", "d": "Canva's own grant for departing employees who want to start a business or community project. Registration closed December 14, so ask Canva directly if you missed it.", "u": "https://www.entrepreneur.com/business-news/canva-is-cutting-employees-after-its-hardest-year-yet-heres-what-their-unusually-generous-severance-packages-include"}
+    ],
+    "sources": [
+      ["Bloomberg: Canva announces layoffs and job changes for about 22% of its workforce", "https://www.bloomberg.com/news/articles/2026-11-03/canva-announces-layoffs-job-changes-for-about-22-of-workforce", ""],
+      ["Entrepreneur: what Canva's severance package includes", "https://www.entrepreneur.com/business-news/canva-is-cutting-employees-after-its-hardest-year-yet-heres-what-their-unusually-generous-severance-packages-include", ""],
+      ["IBTimes: Canva hasn't said how many will actually lose their jobs", "https://www.ibtimes.co.uk/canva-restructures-1271-employees-growth-slows-1830341", ""],
+      ["Canva: About the Canva Creators program", "https://www.canva.com/help/canva-creators-program/", ""],
+      ["Upwork job posts", "https://www.upwork.com/en-gb/freelance-jobs/canva/", "found Dec 16, 2026; posts close fast, so check they're still open"]
+    ]
+  }
+]
