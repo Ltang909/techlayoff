@@ -72,22 +72,22 @@ a.g:hover{transform:translateX(-4px)}
 <div class="orb" style="width:70px;height:70px;right:8%;bottom:18%;animation-delay:-5s"></div>
 <div class="ring" style="width:190px;height:190px;left:42%;bottom:-40px;animation-delay:-3s"></div>
 <div class="pillar" style="width:84px;height:230px;right:40%;bottom:10%;animation-delay:-7s"></div>
-<div class="wrap" style="width:100%"><nav class="nav"><a class="brand" href="/"><b></b>Tech Layoff Club</a><div class="links"><a href="#layoffs">Layoffs</a><a href="#chats">Coffee chats</a><a href="#about">About</a><a href="#join">Get matched</a></div></nav></div>
+<div class="wrap" style="width:100%"><nav class="nav"><a class="brand" href="/"><b></b>Tech Layoff Club</a><div class="links"><a href="/layoffs/">Layoffs</a><a href="/coffee-chats/">Coffee chats</a><a href="/#about">About</a><a href="/get-matched/">Get matched</a></div></nav></div>
 <div class="wrap hero-body">
 <div>
 <p class="eyebrow" style="color:#3b4658">For people laid off from tech</p>
 <h1 style="margin-top:14px">Laid off? There's more open to you than you think.</h1>
 <p class="lead">Grants that don't take a piece of anything. States and provinces that help pay you while you start something. People paying for skills you already have. And other people going through the exact same thing. We find it all and put it in one place.</p>
-<div class="ctas"><a class="btn dark" href="#layoffs">Find your layoff page</a><a class="btn glass" href="#join">Get matched for a coffee chat</a></div>
+<div class="ctas"><a class="btn dark" href="/layoffs/">Find your layoff page</a><a class="btn glass" href="/get-matched/">Get matched for a coffee chat</a></div>
 </div>
 <div class="glass">
 <div class="g top"><b>What you'll find here</b></div>
-<a class="g" href="#layoffs"><span class="num">01</span><b>Free money, with deadlines</b><span>Grants, fellowships and government programs you could actually apply to, sorted by what's open now.</span></a>
-<a class="g" href="#layoffs"><span class="num">02</span><b>Ideas you're weirdly good at</b><span>Stuff people from your old job are well set up to build, plus real posts from people paying for it.</span></a>
-<a class="g" href="#chats"><span class="num">03</span><b>People who get it</b><span>A 1:1 coffee chat with someone else who was laid off. No agenda, no pitch.</span></a>
+<a class="g" href="/layoffs/"><span class="num">01</span><b>Free money, with deadlines</b><span>Grants, fellowships and government programs you could actually apply to, sorted by what's open now.</span></a>
+<a class="g" href="/layoffs/"><span class="num">02</span><b>Ideas you're weirdly good at</b><span>Stuff people from your old job are well set up to build, plus real posts from people paying for it.</span></a>
+<a class="g" href="/coffee-chats/"><span class="num">03</span><b>People who get it</b><span>A 1:1 coffee chat with someone else who was laid off. No agenda, no pitch.</span></a>
 </div>
 </div>
-<div class="wrap strip"><span>Not a job board. Not a networking event.</span><span>Scroll for the latest layoffs ↓</span></div>
+<div class="wrap strip"><span>Not a job board. Not a networking event.</span><span>Scroll for more ↓</span></div>
 </header>
 
 <style>
@@ -107,6 +107,7 @@ a.g:hover{transform:translateX(-4px)}
 <div><strong>$28k</strong><p>What Ontario can give a laid-off person for training and living costs. The US has its own version too.</p></div>
 </div>
 </div></section>
+
 
 <style>
 .layoffs{padding:110px 0}
@@ -131,7 +132,9 @@ a.g:hover{transform:translateX(-4px)}
 <a class="lc" href="/layoffs/vanta-dec-15-2026/"><div class="orb"></div><div><span class="mark">Vanta</span><h3>Got laid off from Vanta? Here's what's actually open to you.</h3></div><div class="meta"><span>Dec 15, 2026 · about 315 people</span><b>Open page →</b></div></a>
 <div class="lc soon"><div><span class="pill">More coming</span><h3 style="margin-top:18px">Laid off from somewhere else?</h3><p>We're adding pages for more layoffs. In the meantime, most of the grants and programs on the Vanta page are open to anyone who got laid off.</p></div><div class="meta"><a href="/layoffs/vanta-dec-15-2026/#money" style="color:var(--deep);text-decoration:none;font-weight:600">See the grants →</a></div></div>
 </div>
+<p style="margin-top:28px"><a href="/layoffs/" style="color:var(--deep);font-weight:600;text-decoration:none">See all layoff pages →</a></p>
 </div></section>
+
 
 <style>
 .chats{position:relative;min-height:760px;overflow:hidden;background:#cfd3d9;color:#fff;display:flex;align-items:center}
@@ -159,7 +162,9 @@ a.g:hover{transform:translateX(-4px)}
 <div><b>Not a networking event</b><p>No name tags, no elevator pitches, no crowd to work.</p></div>
 <div><b>Not a giant group chat</b><p>Two people, one conversation. Small groups may come later, only if members ask for them.</p></div>
 </div>
+<div style="display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin-top:36px"><a class="btn dark" href="/get-matched/">Get matched</a><a class="btn glass" href="/coffee-chats/">How coffee chats work</a></div>
 </div></section>
+
 
 <style>
 .about{padding:110px 0}
@@ -183,89 +188,15 @@ a.g:hover{transform:translateX(-4px)}
 </div>
 </div></section>
 
+
 <style>
-.join{position:relative;overflow:hidden;background:linear-gradient(135deg,#4373ba,#588bd0 55%,#8fb3e6);color:#fff;padding:110px 0}
-.join .sky i{opacity:.35}
-.join .in{position:relative;z-index:2;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:56px;align-items:start}
-.how{list-style:none;counter-reset:n;margin-top:26px;display:flex;flex-direction:column;gap:12px;max-width:30em}
-.how li{counter-increment:n;display:grid;grid-template-columns:34px minmax(0,1fr);gap:2px 14px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.25);border-radius:14px;padding:14px 16px}
-.how li::before{content:counter(n);grid-row:span 2;width:30px;height:30px;border-radius:50%;background:#fff;color:#4373ba;font-weight:700;font-size:13px;display:grid;place-items:center}
-.how b{font-size:15px}.how span{font-size:14px;opacity:.9}
-.join p.d{margin-top:18px;font-size:17px;opacity:.95;max-width:28em}
-.fcard{background:rgba(255,255,255,.97);color:#0f1d33;border-radius:22px;padding:34px;box-shadow:0 30px 80px rgba(15,30,60,.25)}
-.field{margin-bottom:18px}
-.fcard label{display:block;font-size:13px;font-weight:600;margin-bottom:7px;color:#1e2430}
-.fcard input[type=text],.fcard input[type=email],.fcard input[type=url],.fcard select{width:100%;font:16px Inter,sans-serif;padding:12px 14px;min-height:48px;border:1px solid #dfe4ec;border-radius:12px;background:#fff;color:#0f1d33}
-.fcard input:focus,.fcard select:focus{outline:none;border-color:#588bd0;box-shadow:0 0 0 3px rgba(88,139,208,.2)}
-.checks{display:flex;flex-direction:column;gap:8px}
-.checks label{display:flex;gap:10px;align-items:center;font-size:15px;font-weight:400;margin:0;padding:12px 14px;border:1px solid #dfe4ec;border-radius:12px;cursor:pointer}
-.checks label:has(input:checked){border-color:#588bd0;background:#f0f5fc}
-.checks input{width:18px;height:18px;accent-color:#4373ba}
-#submitBtn{width:100%;justify-content:center;background:#0f1d33;color:#fff;margin-top:6px}
-#submitBtn[disabled]{opacity:.6;cursor:wait}
-.fine{margin-top:6px;font-size:13px;color:#5f6878}
-.error{margin-top:12px;font-size:14px;color:#b4442f;display:none}
-.done{display:none;background:rgba(255,255,255,.97);color:#0f1d33;border-radius:22px;padding:34px;font-size:17px;box-shadow:0 30px 80px rgba(15,30,60,.25)}
-@media(max-width:900px){.join .in{grid-template-columns:minmax(0,1fr);gap:32px}}
+.cta{background:var(--soft);padding:88px 0}
+.cta .in{display:flex;justify-content:space-between;align-items:center;gap:28px;flex-wrap:wrap}
+.cta p{color:var(--muted);margin-top:12px;max-width:34em}
 </style>
-<section class="join" id="join">
-<div class="sky"><i></i><i></i><i></i></div>
-<div class="wrap in">
-<div>
-<p class="eyebrow" style="color:#fff;opacity:.85">Coffee chats</p>
-<h2 style="margin-top:12px">Get matched with someone who gets it</h2>
-<p class="d">A full calendar used to come with the job. The good conversations don't have to stop with it. Here's how it works:</p>
-<ol class="how">
-<li><b>Tell us a little about you</b><span>Takes about 2 minutes. A nickname is fine.</span></li>
-<li><b>We match you by hand</b><span>With another laid-off tech worker, usually someone in a similar kind of role. We're matching in small batches, so it can take a bit.</span></li>
-<li><b>You get an email intro</b><span>Then you two pick voice, video or text, and a time that works.</span></li>
-</ol>
-<p class="d" style="margin-top:22px;font-size:15px">It's free. Nobody sees your info except the person you're matched with, and only what you choose to share.</p>
-</div>
-<div>
-<form class="fcard" id="waitlistForm" novalidate="">
-<div class="field">
-<label for="f-name">What should we call you? (only thing public facing)</label>
-<input type="text" id="f-name" autocomplete="nickname" required="">
-<p class="fine">A nickname is fine.</p>
-</div>
-<div class="field">
-<label for="f-email">Email (won't be public facing, used to send meeting invites)</label>
-<input type="email" id="f-email" autocomplete="email" required="">
-</div>
-<div class="field">
-<label for="f-function">Job function (used to curate chats)</label>
-<select id="f-function">
-<option value="">Select your function</option>
-<option value="Engineering">Engineering</option>
-<option value="Product">Product</option>
-<option value="Design">Design</option>
-<option value="Marketing">Marketing</option>
-<option value="Sales">Sales</option>
-<option value="Operations">Operations</option>
-<option value="People &amp; HR">People &amp; HR</option>
-<option value="Other">Other</option>
-<option value="Prefer not to disclose">Prefer not to disclose</option>
-</select>
-</div>
-<div class="field">
-<label for="f-story">LinkedIn profile (not visible to anyone, used only to verify past employment so the community stays real)</label>
-<input type="url" id="f-story" inputmode="url" autocomplete="url" spellcheck="false" placeholder="linkedin.com/in/yourname">
-</div>
-<div class="field">
-<label>What would you want most?</label>
-<div class="checks" id="f-wants">
-<label><input type="checkbox" value="A 1:1 coffee chat with someone in the same spot"> 1:1 online coffee chats</label>
-<label><input type="checkbox" value="Job leads and referrals"> Job leads and referrals</label>
-<label><input type="checkbox" value="Just lurking for now"> Just lurking for now</label>
-</div>
-</div>
-<button class="btn" type="submit" id="submitBtn">Request a match</button>
-<p class="fine" style="margin-top:12px">No spam, ever.</p>
-<p class="error" id="formError" role="alert"></p>
-</form>
-<div class="done" id="doneMsg">Got it, your match request is in. We match people by hand in small batches, so it can take a little while. You'll get an email from me once we've found someone for you.</div>
-</div>
+<section class="cta" id="join"><div class="wrap in">
+<div><h2>Want to talk to someone who gets it?</h2><p>We hand-match you for a free 1:1 coffee chat with another laid-off tech worker. Takes about 2 minutes to request.</p></div>
+<a class="btn dark" href="/get-matched/">Get matched for a coffee chat →</a>
 </div></section>
 
 <style>
@@ -275,63 +206,7 @@ a.g:hover{transform:translateX(-4px)}
 </style>
 <footer class="foot"><div class="wrap"><span><b>Tech Layoff Club</b> · started by someone who was laid off too</span><span>We're not a law firm or a financial advisor. We just collect stuff that helps.</span></div></footer>
 
-<script>
-  // Posts to the Tech Layoff Club Google Form, which feeds the linked
-  // Sheet. Entry IDs below point at the live form (responder access is
-  // "Anyone with the link", verified 2026-10-12).
-  var CONFIG = {
-    endpoint: 'https://docs.google.com/forms/d/e/1FAIpQLSf4sngDfyIK8Za7286CtZ6Pq7MMfF76U7EQ6u7x7y7VEttTKA/formResponse',
-    entries: { name: 'entry.1923042000', email: 'entry.1616939602', story: 'entry.788258972', wants: 'entry.2028165513', referral: 'entry.1818489668', jobFunction: 'entry.661880214' }
-  };
-  var form = document.getElementById('waitlistForm');
-  var errorEl = document.getElementById('formError');
-  var button = document.getElementById('submitBtn');
 
-  function showError(msg){ errorEl.textContent = msg; errorEl.style.display = 'block'; }
-  function clearError(){ errorEl.textContent = ''; errorEl.style.display = 'none'; }
-
-  form.addEventListener('submit', function(e){
-    e.preventDefault();
-    clearError();
-    var name = document.getElementById('f-name').value.trim();
-    var email = document.getElementById('f-email').value.trim();
-    var storyEl = document.getElementById('f-story');
-    var story = storyEl ? storyEl.value.trim() : '';
-    var referralEl = document.getElementById('f-referral');
-    var referral = referralEl ? referralEl.value.trim() : '';
-    var jobFunctionEl = document.getElementById('f-function');
-    var jobFunction = jobFunctionEl ? jobFunctionEl.value : '';
-    var wants = Array.prototype.slice.call(document.querySelectorAll('#f-wants input:checked')).map(function(c){ return c.value; });
-
-    if(!name){ showError('Tell us what to call you. A nickname is fine.'); return; }
-    if(!email || email.indexOf('@') === -1 || email.split('@')[1].indexOf('.') === -1){ showError('That email address does not look complete.'); return; }
-    if(wants.length === 0){ showError('Pick at least one thing you would want most.'); return; }
-
-    if(!CONFIG.entries.email){
-      showError('Matching opens in a moment. Please check back shortly.');
-      return;
-    }
-    button.disabled = true;
-    var original = button.textContent;
-    button.textContent = 'Joining...';
-    var body = new URLSearchParams();
-    body.set(CONFIG.entries.name, name);
-    body.set(CONFIG.entries.email, email);
-    if(story) body.set(CONFIG.entries.story, story);
-    wants.forEach(function(w){ body.append(CONFIG.entries.wants, w); });
-    if(referral) body.set(CONFIG.entries.referral, referral);
-    if(jobFunction && CONFIG.entries.jobFunction) body.set(CONFIG.entries.jobFunction, jobFunction);
-    fetch(CONFIG.endpoint, {method: 'POST', mode: 'no-cors', body: body}).then(function(){
-      form.style.display = 'none';
-      document.getElementById('doneMsg').style.display = 'block';
-    }).catch(function(){
-      showError('Something went wrong on our side. Please try again.');
-    }).finally(function(){
-      button.disabled = false;
-      button.textContent = original;
-    });
-  });
-</script>
 <script>{
 const cv=document.getElementById('weave'),cx=cv.getContext('2d');let W=0,H=0,t=0;
 const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
